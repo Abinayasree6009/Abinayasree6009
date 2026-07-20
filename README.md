@@ -1,59 +1,18 @@
 # 👋 Hi, I'm Abinaya Sree R. J.
 
-🎓 M.E. Communication Systems (Coursework Completed)
+### AI Research • Communication Systems • Machine Learning • Deep Learning
 
-💡 Passionate about Artificial Intelligence, Communication Systems, and Engineering Research.
-
----
-
-## 🔬 Research Interests
-
-- Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Antenna Design
-- Wireless Communication
-- Surrogate Modeling
+I'm passionate about applying Artificial Intelligence to engineering problems, particularly in antenna design, wireless communication, and surrogate modeling. I enjoy exploring new technologies, conducting research, and building practical AI-driven solutions.
 
 ---
 
-## 📄 Publication
+### 🛠 Tech Stack
 
-**Artificial Intelligence for Antenna Design, Surrogate Modeling, and Optimization: A Review of Methods, Trends, and Open Challenges**
-
-Published in **IJARCCE (2026)**
-
-DOI: https://doi.org/10.17148/IJARCCE.2026.15718
-
----
-
-## 💻 Featured Projects
-
-### AI-Based Antenna Return Loss Prediction
-- Deep Neural Network (DNN)
-- CST Studio Suite
-- TensorFlow
-- Streamlit
-- Hugging Face Deployment
-
-### AI Antenna Design Review
-Published review paper on Artificial Intelligence for antenna design, surrogate modeling, and optimization.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![CST Studio](https://img.shields.io/badge/CST%20Studio-005BAC?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
-
-## 🛠 Technical Skills
-
-- Python
-- Machine Learning
-- Deep Learning
-- TensorFlow
-- Scikit-learn
-- CST Studio Suite
-- Streamlit
-
----
-
-## 📫 Connect with Me
-
-- LinkedIn: **https://www.linkedin.com/in/abinaya-sree-r-j-210120289/**
-- Email: **abinayasree012@gmail.com**
