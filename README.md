@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋 I'm Abinaya Sree R. J.</h1>
+<h1 align="center">Hi I'm Abinaya Sree R. J.</h1>
 
 <h3 align="center">
 AI Research • Communication Systems • Deep Learning • Antenna Design
