@@ -1,6 +1,12 @@
-# 👋 Hi, I'm Abinaya Sree R. J.
+<h1 align="center">Abinaya Sree R. J.</h1>
 
-### AI Research • Communication Systems • Machine Learning • Deep Learning
+<h3 align="center">
+AI Research • Communication Systems • Machine Learning • Deep Learning
+</h3>
+
+<p align="center">
+Researching intelligent antenna design, surrogate modeling, and AI-driven engineering solutions.
+</p>
 
 I'm passionate about applying Artificial Intelligence to engineering problems, particularly in antenna design, wireless communication, and surrogate modeling. I enjoy exploring new technologies, conducting research, and building practical AI-driven solutions.
 
