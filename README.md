@@ -1,20 +1,16 @@
-<h1 align="center">Hi I'm Abinaya Sree R. J.</h1>
+<h1 align="center">Hi 👋 I'm Abinaya Sree R. J.</h1>
 
 <h3 align="center">
 AI Research • Communication Systems • Deep Learning • Antenna Design
 </h3>
 
 <p align="center">
-Passionate about applying Artificial Intelligence to solve engineering problems in communication systems through research, machine learning, and deep learning.
+Passionate about applying Artificial Intelligence to solve engineering problems in Communication Systems through research, machine learning, and deep learning.
 </p>
 
 <p align="center">
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/abinaya-sree-r-j-210120289/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Abinayasree6009">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="mailto:abinayasree012@gmail.com">
@@ -24,71 +20,52 @@ Passionate about applying Artificial Intelligence to solve engineering problems 
 
 ---
 
-# 👩‍💻 About Me
+## 👩‍💻 About Me
 
-- 🎓 M.E. in Communication Systems
-- 🤖 Interested in Artificial Intelligence and Machine Learning for Engineering Applications
-- 📡 Research focus on AI-assisted Antenna Design, Surrogate Modeling, and Wireless Communication
-- 🧠 Passionate about Deep Learning, RF Engineering, and Intelligent Communication Systems
-- 🚀 Continuously building AI-powered projects and exploring emerging technologies
-
----
-
-# 🛠️ Tech Stack
-
-### Programming
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Artificial Intelligence
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-
-### RF & Simulation
-
-- CST Studio Suite
-
-### Deployment
-
-- Streamlit
-- Hugging Face Spaces
-
-### Development Tools
-
-- Git
-- GitHub
-- Google Colab
+- 🎓 Master of Engineering in Communication Systems
+- 🤖 Interested in Artificial Intelligence for Engineering Applications
+- 📡 Research Focus: AI-assisted Antenna Design, Surrogate Modeling, and Wireless Communication
+- 📚 Passionate about AI Research, Deep Learning, and Intelligent Engineering Solutions
+- 🚀 Continuously exploring practical AI solutions for communication systems
 
 ---
 
-# 📌 Featured Projects
+## 🚀 Explore My Work
 
-| Project | Description |
-|----------|-------------|
-| **AI Antenna Design Tool** | AI-powered web application for real-time S11 prediction using a Deep Neural Network surrogate model. |
-| **AI Antenna Review Paper** | Comprehensive review of Artificial Intelligence techniques for antenna design, surrogate modeling, and optimization. |
-| **AI Tools I Use** | Curated collection of AI tools supporting research, engineering projects, and productivity. |
+### 🛰️ AI Antenna Design Tool
 
----
+AI-powered web application for real-time prediction of **S11 (Return Loss)** using a Deep Neural Network surrogate model.
 
-# 📊 GitHub Stats
+[![Repository](https://img.shields.io/badge/Open%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abinayasree6009/AI-Antenna-Design-Tool)
 
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Abinayasree6009&show_icons=true&theme=default" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abinayasree6009&layout=compact&theme=default" height="170"/>
-
-</p>
+[![Launch Live Demo](https://img.shields.io/badge/Launch%20Live%20Demo-00C853?style=for-the-badge&logo=huggingface&logoColor=white)](https://ai-antenna-design-tool-ai-antenna-design-tool.hf.space/)
 
 ---
 
-# 📫 Connect With Me
+### 📖 AI Antenna Review Paper
 
-- 💼 LinkedIn: https://www.linkedin.com/in/abinaya-sree-r-j-210120289/
-- 📧 Email: abinayasree012@gmail.com
+A comprehensive review of Artificial Intelligence techniques for antenna design, surrogate modeling, inverse design, and optimization.
+
+[![Repository](https://img.shields.io/badge/Open%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abinayasree6009/AI-Antenna-Review-Paper)
 
 ---
 
-⭐ Thanks for visiting my profile!
+### 🤖 AI Tools I Use
+
+A curated collection of AI tools that support my research, engineering projects, technical writing, and productivity.
+
+[![Explore AI Tools](https://img.shields.io/badge/Explore%20AI%20Tools-6A1B9A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abinayasree6009/AI-Tools-I-Use)
+
+---
+
+## 📫 Connect With Me
+
+💼 **LinkedIn**  
+https://www.linkedin.com/in/abinaya-sree-r-j-210120289/
+
+📧 **Email**  
+abinayasree012@gmail.com
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
