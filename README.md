@@ -1,4 +1,4 @@
-<h1 align="center">Abinaya Sree R. J.</h1>
+<h1 align="center">Abinaya Sree R J</h1>
 
 <h3 align="center">
 AI Research • Communication Systems • Machine Learning • Deep Learning
@@ -8,17 +8,51 @@ AI Research • Communication Systems • Machine Learning • Deep Learning
 Researching intelligent antenna design, surrogate modeling, and AI-driven engineering solutions.
 </p>
 
-I'm passionate about applying Artificial Intelligence to engineering problems, particularly in antenna design, wireless communication, and surrogate modeling. I enjoy exploring new technologies, conducting research, and building practical AI-driven solutions.
+---
+
+## Tools & Platforms
+
+<p align="left">
+
+<a href="https://ai-antenna-design-tool-ai-antenna-design-tool.hf.space/" target="_blank">
+<img src="https://img.shields.io/badge/AI%20Antenna%20Tool-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</a>
+
+<a href="https://huggingface.co/spaces/AI-Antenna-Design-Tool/AI-Antenna-Design-Tool" target="_blank">
+<img src="https://img.shields.io/badge/Hugging%20Face-Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+</a>
+
+<a href="https://github.com/Abinayasree6009" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/abinaya-sree-r-j-210120289/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://doi.org/10.17148/IJARCCE.2026.15718" target="_blank">
+<img src="https://img.shields.io/badge/Research%20Paper-IJARCCE-blue?style=for-the-badge"/>
+</a>
+
+<a href="#ai-tools-i-use">
+<img src="https://img.shields.io/badge/AI%20Tools-My%20Toolkit-success?style=for-the-badge"/>
+</a>
+
+</p>
 
 ---
 
-### 🛠 Tech Stack
+## AI Tools I Use
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![CST Studio](https://img.shields.io/badge/CST%20Studio-005BAC?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+| Tool | Purpose |
+|------|---------|
+| ChatGPT | Research, Writing & Brainstorming |
+| Claude | Technical Analysis |
+| NotebookLM | Literature Review |
+| Google AI Studio | AI Development |
+| Julius | Data Analysis |
+| Google Stitch | UI Prototyping |
+| Wispr Flow | Voice Productivity |
+| Comet | AI Coding Assistant |
 
 ---
