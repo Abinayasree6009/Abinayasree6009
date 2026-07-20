@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋 I'm Abinaya Sree R. J.</h1>
+<h1 align="center">Hi I'm Abinaya Sree R J</h1>
 
 <h3 align="center">
 AI Research • Communication Systems • Deep Learning • Antenna Design
@@ -12,15 +12,11 @@ Passionate about applying Artificial Intelligence to solve engineering problems 
 <a href="https://www.linkedin.com/in/abinaya-sree-r-j-210120289/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
-<a href="mailto:abinayasree012@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 </p>
 
 ---
 
-## 👩‍💻 About Me
+# 👩‍💻 About Me
 
 - 🎓 Master of Engineering in Communication Systems
 - 🤖 Interested in Artificial Intelligence for Engineering Applications
@@ -30,40 +26,68 @@ Passionate about applying Artificial Intelligence to solve engineering problems 
 
 ---
 
-## 🚀 Explore My Work
+# 🚀 AI Antenna Design Tool
 
-### 🛰️ AI Antenna Design Tool
+An AI-powered web application for real-time prediction of **S11 (Return Loss)** using a Deep Neural Network surrogate model.
 
-AI-powered web application for real-time prediction of **S11 (Return Loss)** using a Deep Neural Network surrogate model.
+<p align="center">
 
-[![Repository](https://img.shields.io/badge/Open%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abinayasree6009/AI-Antenna-Design-Tool)
+<a href="https://ai-antenna-design-tool-ai-antenna-design-tool.hf.space/">
 
-[![Launch Live Demo](https://img.shields.io/badge/Launch%20Live%20Demo-00C853?style=for-the-badge&logo=huggingface&logoColor=white)](https://ai-antenna-design-tool-ai-antenna-design-tool.hf.space/)
+<img src="https://img.shields.io/badge/🚀%20Launch%20Web%20Application-00C853?style=for-the-badge"/>
 
----
+</a>
 
-### 📖 AI Antenna Review Paper
-
-A comprehensive review of Artificial Intelligence techniques for antenna design, surrogate modeling, inverse design, and optimization.
-
-[![Repository](https://img.shields.io/badge/Open%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abinayasree6009/AI-Antenna-Review-Paper)
+</p>
 
 ---
 
-### 🤖 AI Tools I Use
+# 📖 Published Review Paper
 
-A curated collection of AI tools that support my research, engineering projects, technical writing, and productivity.
+**Artificial Intelligence for Antenna Design, Surrogate Modeling, and Optimization: A Review of Methods, Trends, and Open Challenges**
 
-[![Explore AI Tools](https://img.shields.io/badge/Explore%20AI%20Tools-6A1B9A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abinayasree6009/AI-Tools-I-Use)
+<p align="center">
+
+<a href="https://iarjset.com/wp-content/uploads/2026/07/IJARCCE.2026.15718-Artificial.pdf">
+
+<img src="https://img.shields.io/badge/📄%20Read%20Published%20Paper-1565C0?style=for-the-badge"/>
+
+</a>
+
+</p>
 
 ---
 
-## 📫 Connect With Me
+# 🤖 AI Tools I Use
 
-💼 **LinkedIn**  
+### Research & Learning
+
+![NotebookLM](https://img.shields.io/badge/NotebookLM-4285F4?style=flat-square)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square)
+![Claude](https://img.shields.io/badge/Claude-D97706?style=flat-square)
+![Perplexity](https://img.shields.io/badge/Perplexity-111827?style=flat-square)
+
+### Development
+
+![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat-square)
+![Julius AI](https://img.shields.io/badge/Julius_AI-7C3AED?style=flat-square)
+![Comet](https://img.shields.io/badge/Comet-2563EB?style=flat-square)
+
+### Design & Productivity
+
+![Google Stitch](https://img.shields.io/badge/Google_Stitch-4285F4?style=flat-square)
+![Wispr Flow](https://img.shields.io/badge/Wispr_Flow-9333EA?style=flat-square)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square)
+
+---
+
+# 📫 Connect With Me
+
+**LinkedIn**
+
 https://www.linkedin.com/in/abinaya-sree-r-j-210120289/
 
-📧 **Email**  
+**Mail ID**
 abinayasree012@gmail.com
 
 ---
