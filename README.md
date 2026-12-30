@@ -12,6 +12,9 @@ Passionate about applying Artificial Intelligence to solve engineering problems 
 <a href="https://www.linkedin.com/in/abinaya-sree-r-j-210120289/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+<a href="https://abinayasree6009.github.io/portfolio/" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-E9145E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 </p>
 
 ---
@@ -82,6 +85,10 @@ An AI-powered web application for real-time prediction of **S11 (Return Loss)** 
 ---
 
 # 📫 Connect With Me
+
+**Portfolio**
+
+https://abinayasree6009.github.io/portfolio/
 
 **LinkedIn**
 
